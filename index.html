@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Mein Buch – Community & Updates</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <style>
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #050816;
+      color: #f9fafb;
+      display: flex;
+      min-height: 100vh;
+      justify-content: center;
+      padding: 40px 16px;
+    }
+    .container {
+      max-width: 800px;
+      width: 100%;
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 18px;
+      padding: 28px 22px;
+      box-shadow: 0 24px 60px rgba(15, 23, 42, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.3);
+    }
+    h1 {
+      font-size: clamp(2.1rem, 3vw, 2.6rem);
+      margin: 0 0 10px;
+    }
+    .subtitle {
+      color: #9ca3af;
+      margin-bottom: 20px;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.1);
+      color: #7dd3fc;
+      font-size: 0.8rem;
+      margin-bottom: 14px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: minmax(0, 2.2fr) minmax(0, 1.6fr);
+      gap: 22px;
+    }
+    @media (max-width: 720px) {
+      .grid {
+        grid-template-columns: minmax(0, 1fr);
+      }
+    }
+    .section-title {
+      font-size: 1rem;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      color: #9ca3af;
+      margin-bottom: 8px;
+    }
+    .card {
+      background: rgba(15, 23, 42, 0.9);
+      border-radius: 14px;
+      padding: 14px 14px 16px;
+      border: 1px solid rgba(148, 163, 184, 0.4);
+      margin-bottom: 12px;
+    }
+    .email-form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .email-form input {
+      padding: 10px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      background: rgba(15, 23, 42, 0.9);
+      color: #f9fafb;
+      outline: none;
+    }
+    .email-form button {
+      border-radius: 999px;
+      border: none;
+      padding: 10px 16px;
+      background: linear-gradient(135deg, #38bdf8, #6366f1);
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .email-form small {
+      font-size: 0.7rem;
+      color: #9ca3af;
+    }
+    .social-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .social-links a {
+      text-decoration: none;
+      color: #e5e7eb;
+      border-radius: 999px;
+      border: 1px solid rgba(148, 163, 184, 0.7);
+      padding: 6px 10px;
+      font-size: 0.85rem;
+    }
+    .updates li {
+      margin-bottom: 4px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <div class="badge">
+      🔖 Work in Progress · Begleite das Buch
+    </div>
+    <h1>Mein Buch – <span style="color:#38bdf8;">Community für Leser:innen</span></h1>
+    <p class="subtitle">
+      Ich schreibe gerade an einem neuen Buch und nehme dich mit auf die Reise:
+      Einblicke ins Schreiben, exklusive Leseproben und Updates direkt in dein Postfach.
+    </p>
+
+    <div class="grid">
+      <section>
+        <div class="section-title">Newsletter</div>
+        <div class="card">
+          <p><strong>Trag dich ein</strong>, wenn du:</p>
+          <ul>
+            <li>neue Kapitel und Leseproben zuerst lesen willst</li>
+            <li>Einblicke in Figuren, Welt & Schreibprozess magst</li>
+            <li>bei Entscheidungen (Cover, Titel, etc.) mit abstimmen möchtest</li>
+          </ul>
+
+          <!-- HIER später das echte Formular deines Newsletter-Anbieters einfügen -->
+          <form class="email-form">
+            <input type="email" placeholder="Deine E-Mail-Adresse" required />
+            <button type="button">Bald verfügbar – Newsletter-Anmeldung</button>
+            <small>
+              Sobald du deinen Newsletter-Anbieter gewählt hast, binden wir hier das echte Formular ein.
+            </small>
+          </form>
+        </div>
+
+        <div class="section-title">Updates</div>
+        <div class="card updates">
+          <ul>
+            <li><strong>Aktuell:</strong> Ich arbeite am nächsten Kapitel.</li>
+            <li>Bald: Erste exklusive Leseprobe für Newsletter-Abonnent:innen.</li>
+          </ul>
+        </div>
+      </section>
+
+      <aside>
+        <div class="section-title">Über mich</div>
+        <div class="card">
+          <p><strong>Hier kommt dein Name hin</strong></p>
+          <p>
+            Kurze Vorstellung von dir: Was schreibst du? In welchem Genre?
+            Was dürfen Leser:innen von deinem Buch erwarten?
+          </p>
+        </div>
+
+        <div class="section-title">Community</div>
+        <div class="card">
+          <p><strong>Connecte dich mit mir auf Social Media:</strong></p>
+          <div class="social-links">
+            <a href="https://www.tiktok.com" target="_blank">TikTok</a>
+            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+          </div>
+          <p style="margin-top:8px;font-size:0.85rem;color:#9ca3af;">
+            In Kürze tauschen wir uns hier noch direkter aus – bis dahin findest du Live-Einblicke & kurze Clips vor allem auf TikTok und Instagram.
+          </p>
+        </div>
+      </aside>
+    </div>
+  </main>
+</body>
+</html>
